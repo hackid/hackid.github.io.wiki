@@ -4,8 +4,8 @@ There are many ways to help out, from adding resources to fixing a bug in the we
 
 To make it easier to get started, I've listed some possible opportunities:
 
-* Coding
-* Instructional Design
+* [Coding](https://github.com/hackid/hackid.github.io/wiki/Contributing-Code)
+* [Instructional Design](https://github.com/hackid/hackid.github.io/wiki/Instructional-Design)
 
 If you run into any problems, please log an issue on our [issue tracker](https://github.com/hackid/hackid.github.io/issues), or post to our developer mailing list. You might also be interested in checking out our user documentation.
 
