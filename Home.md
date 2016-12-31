@@ -6,6 +6,7 @@ To make it easier to get started, I've listed some possible opportunities:
 
 * [Coding](https://github.com/hackid/hackid.github.io/wiki/Contributing-Code)
 * [Instructional Design](https://github.com/hackid/hackid.github.io/wiki/Instructional-Design)
+* [Submitting a New Resource](https://github.com/hackid/hackid.github.io/wiki/Suggesting-New-Resources)
 
 If you run into any problems, please log an issue on our [issue tracker](https://github.com/hackid/hackid.github.io/issues), or post to our developer mailing list. You might also be interested in checking out our user documentation.
 
