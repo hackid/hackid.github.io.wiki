@@ -7,4 +7,4 @@ Some initial guide ideas:
 * User Experience Design
 * Starting a Business
 
-Check the issues for the issues for the **guide creation** label.
+Check the issues for the **guide creation** label or submit an issue yourself!
