@@ -1,4 +1,4 @@
-Thank you for your interest in contributing to the Hack ID Project, and in making it easier for new instructional designers to learn this school!
+Thank you for your interest in contributing to the Hack ID Project, and in making it easier for new instructional designers to learn using free resources!
 
 There are many ways to help out, from adding resources to fixing a bug in the website. Don't be discouraged if you're new to github or open source, or if you're still a student -- this project is for all of us newbs.
 
